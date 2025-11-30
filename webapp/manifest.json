@@ -1,0 +1,109 @@
+{
+  "_version": "1.76.0",
+  "sap.app": {
+    "id": "com.himadri.practice.project2",
+    "type": "application",
+    "i18n": "i18n/i18n.properties",
+    "applicationVersion": {
+      "version": "0.0.1"
+    },
+    "title": "{{appTitle}}",
+    "description": "{{appDescription}}",
+    "resources": "resources.json",
+    "sourceTemplate": {
+      "id": "@sap/generator-fiori:basic",
+      "version": "1.19.6",
+      "toolsId": "e30b84c6-ffd5-4009-8e96-80408ca4ee1b"
+    }
+  },
+  "sap.ui": {
+    "technology": "UI5",
+    "icons": {
+      "icon": "",
+      "favIcon": "",
+      "phone": "",
+      "phone@2": "",
+      "tablet": "",
+      "tablet@2": ""
+    },
+    "deviceTypes": {
+      "desktop": true,
+      "tablet": true,
+      "phone": true
+    }
+  },
+  "sap.ui5": {
+    "flexEnabled": true,
+    "dependencies": {
+      "minUI5Version": "1.143.0",
+      "libs": {
+        "sap.m": {},
+        "sap.ui.core": {}
+      }
+    },
+    "contentDensities": {
+      "compact": true,
+      "cozy": true
+    },
+    "models": {
+      "i18n": {
+        "type": "sap.ui.model.resource.ResourceModel",
+        "settings": {
+          "bundleName": "com.himadri.practice.project2.i18n.i18n"
+        }
+      }
+    },
+    "resources": {
+      "css": [
+        {
+          "uri": "css/style.css"
+        }
+      ]
+    },
+    "routing": {
+      "config": {
+        "routerClass": "sap.m.routing.Router",
+        "controlAggregation": "pages",
+        "controlId": "app",
+        "transition": "slide",
+        "type": "View",
+        "viewType": "XML",
+        "path": "com.himadri.practice.project2.view",
+        "async": true,
+        "viewPath": "com.himadri.practice.project2.view"
+      },
+      "routes": [
+        {
+          "name": "RouteApp1",
+          "pattern": "",
+          "target": [
+            "TargetApp1"
+          ]
+        },
+        {
+          "name": "RouteApp2",
+          "pattern": "RouteNE",
+          "target": [
+            "TargetViewApp2"
+          ]
+        }
+      ],
+      "targets": {
+        "TargetApp1": {
+          "id": "App1",
+          "name": "App1"
+        },
+        "TargetViewApp2":{
+          "id":"App2",
+          "name":"App2"
+        }
+      }
+    },
+    "rootView": {
+      "viewName": "com.himadri.practice.project2.view.App",
+      "type": "XML",
+      "id": "App",
+      "async": true
+    }
+  }
+}

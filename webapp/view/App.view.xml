@@ -1,0 +1,8 @@
+<mvc:View controllerName="com.himadri.practice.project2.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <App id="app">
+    <Text id="apptext"  text="Hi from app.view inside the app"></Text>
+    </App>
+</mvc:View>

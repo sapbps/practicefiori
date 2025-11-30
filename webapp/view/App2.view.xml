@@ -1,0 +1,19 @@
+<mvc:View controllerName="com.himadri.practice.project2.controller.App"
+    displayBlock="true"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Text id="_IDGenText82"  text="Hi from app2.view"></Text>
+    <Button id="_IDGenButton82" text="Click to View app 1" press="onClickTakeApp1"></Button>
+    <List id="_IDGenList1"
+		headerText="Products"
+		headerLevel="H2"
+		 >
+		<StandardListItem id="_IDGenStandardListItem2"
+			title="{Name}"
+			counter="{Quantity}"/>
+            <StandardListItem id="_IDGenStandardListItem3"
+			title="{Name}"
+			counter="{Quantity}"/>
+	</List>
+   
+</mvc:View>
